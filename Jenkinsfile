@@ -3,7 +3,7 @@ pipeline {
 
     tools {
         maven 'Maven_3.6.3'
-        jdk 'Jdk_17'
+        jdk 'jdk_17'
     }
 
     parameters {
